@@ -6,7 +6,8 @@ using namespace std;
 int main() {
     Matrix m;
     bool valid = m.parseMatrix("[1 -2.5 3;4 5.25 6]");
-    bool invalid = m.parseMatrix("[1 -2.5 10;4 5.2]");
+    Matrix bad;
+    bool invalid = bad.parseMatrix("[1 -2.5 10;4 5.2]");
 
     cout << "Valid Matrix:     " << m.toString() << endl;
     cout << "Invalid Rejected: " << (!invalid ? "YES" : "NO") << endl;
